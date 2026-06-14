@@ -1,0 +1,2936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreedeeptam – Handcrafted Terracotta Jewellery</title>
+<meta name="description" content="Discover Shreedeeptam – premium handcrafted terracotta jewellery where tradition meets elegance. Bridal, festive, and everyday collections crafted by skilled artisans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --terracotta: #C96A3D;
+    --terracotta-light: #E8896B;
+    --terracotta-dark: #A0502C;
+    --maroon: #7A1F1F;
+    --maroon-light: #9E3333;
+    --gold: #D4AF37;
+    --gold-light: #E8CC6E;
+    --gold-dark: #A88B22;
+    --cream: #FFF8F0;
+    --beige: #F5E6D3;
+    --beige-dark: #EDD4B8;
+    --brown: #3E2723;
+    --brown-light: #5D3A35;
+    --warm-white: #FEFAF6;
+    --text-muted: #8B6F67;
+    --border: rgba(201,106,61,0.15);
+    --border-gold: rgba(212,175,55,0.3);
+    --shadow: 0 8px 40px rgba(62,39,35,0.08);
+    --shadow-hover: 0 16px 60px rgba(62,39,35,0.14);
+    --radius: 4px;
+    --radius-lg: 8px;
+    --radius-xl: 16px;
+    --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--brown);
+  }
+
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+  .container-sm { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* ANNOUNCEMENT BAR */
+  .announcement {
+    background: var(--maroon);
+    color: var(--gold-light);
+    text-align: center;
+    padding: 10px 24px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+  }
+  .announcement span { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 15px; }
+
+  /* NAVIGATION */
+  nav {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(62,39,35,0.06);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    gap: 24px;
+  }
+
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  .nav-logo .brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--maroon);
+    letter-spacing: 0.04em;
+  }
+
+  .nav-logo .brand-tagline {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--gold-dark);
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-top: 1px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--brown);
+    transition: var(--transition);
+    position: relative;
+    padding-bottom: 2px;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--terracotta);
+    transition: var(--transition);
+  }
+
+  .nav-links a:hover { color: var(--terracotta); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nav-icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--brown);
+    font-size: 20px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    position: relative;
+  }
+
+  .nav-icon-btn:hover { background: var(--beige); color: var(--terracotta); }
+
+  .cart-badge {
+    position: absolute;
+    top: 4px; right: 4px;
+    background: var(--terracotta);
+    color: white;
+    font-size: 9px;
+    font-weight: 600;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-search {
+    display: flex;
+    align-items: center;
+    background: var(--beige);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 8px 16px;
+    gap: 8px;
+    transition: var(--transition);
+  }
+
+  .nav-search:focus-within {
+    border-color: var(--terracotta);
+    background: white;
+  }
+
+  .nav-search input {
+    border: none;
+    background: transparent;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--brown);
+    width: 160px;
+    outline: none;
+  }
+
+  .nav-search input::placeholder { color: var(--text-muted); }
+  .nav-search svg { color: var(--text-muted); flex-shrink: 0; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--maroon) 0%, #5A1515 60%, #3D0E0E 100%);
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.06;
+    background-image:
+      radial-gradient(circle at 20% 50%, var(--gold) 1px, transparent 1px),
+      radial-gradient(circle at 80% 30%, var(--gold) 1px, transparent 1px),
+      radial-gradient(circle at 50% 80%, var(--gold) 1px, transparent 1px);
+    background-size: 60px 60px, 80px 80px, 100px 100px;
+  }
+
+  .hero-mandala {
+    position: absolute;
+    right: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 700px;
+    height: 700px;
+    opacity: 0.07;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    padding: 80px 0;
+  }
+
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .hero-eyebrow-line {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-eyebrow span {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 5.5vw, 72px);
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 24px;
+    line-height: 1.1;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,248,240,0.72);
+    margin-bottom: 44px;
+    max-width: 500px;
+    line-height: 1.75;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--terracotta);
+    color: white;
+    padding: 15px 36px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: var(--transition);
+    border: 1.5px solid var(--terracotta);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn-primary:hover {
+    background: var(--terracotta-dark);
+    border-color: var(--terracotta-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(201,106,61,0.35);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--gold-light);
+    padding: 15px 36px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: var(--transition);
+    border: 1.5px solid rgba(212,175,55,0.5);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .btn-outline:hover {
+    background: rgba(212,175,55,0.1);
+    border-color: var(--gold);
+    color: var(--gold);
+    transform: translateY(-2px);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 56px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(212,175,55,0.2);
+  }
+
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 11px;
+    color: rgba(255,248,240,0.55);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .hero-image-area {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 48%;
+    overflow: hidden;
+  }
+
+  .hero-visual {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #8B4513 0%, #C96A3D 40%, #E8896B 70%, #D4AF37 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .hero-jewellery-mockup {
+    width: 320px;
+    height: 420px;
+    position: relative;
+  }
+
+  /* SECTION HEADERS */
+  .section-header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+
+  .section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .section-eyebrow-line { width: 32px; height: 1px; background: var(--gold); }
+
+  .section-eyebrow span {
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    font-weight: 500;
+  }
+
+  .section-title {
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 16px;
+  }
+
+  .section-title em { font-style: italic; color: var(--terracotta); }
+
+  .section-desc {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.8;
+  }
+
+  /* BRAND STORY */
+  .brand-story {
+    padding: 100px 0;
+    background: var(--beige);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .brand-story::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .story-image-mosaic {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 220px 180px;
+    gap: 12px;
+  }
+
+  .story-img {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .story-img-main {
+    grid-row: span 2;
+    grid-column: 1;
+  }
+
+  .story-img-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.6s ease;
+  }
+
+  .story-img:hover .story-img-bg { transform: scale(1.04); }
+
+  .story-img-1 .story-img-bg {
+    background: linear-gradient(160deg, #8B4513 0%, #C96A3D 50%, #E8896B 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .story-img-2 .story-img-bg {
+    background: linear-gradient(160deg, #3D0E0E 0%, #7A1F1F 60%, #9E3333 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .story-img-3 .story-img-bg {
+    background: linear-gradient(160deg, #A88B22 0%, #D4AF37 60%, #E8CC6E 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .story-img-placeholder {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    color: rgba(255,255,255,0.25);
+    text-align: center;
+    line-height: 1;
+  }
+
+  .artisan-badge {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    background: rgba(62,39,35,0.9);
+    color: var(--gold-light);
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
+  }
+
+  .story-content {}
+
+  .story-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-style: italic;
+    color: var(--maroon);
+    border-left: 3px solid var(--gold);
+    padding-left: 20px;
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+
+  .story-text {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.85;
+  }
+
+  .artisan-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+  }
+
+  .artisan-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--terracotta), var(--maroon));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--gold-light);
+    flex-shrink: 0;
+  }
+
+  .artisan-info-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--brown);
+  }
+
+  .artisan-info-role {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+  }
+
+  /* COLLECTIONS */
+  .collections {
+    padding: 100px 0;
+    background: var(--cream);
+  }
+
+  .collections-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto;
+    gap: 20px;
+  }
+
+  .collection-card {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    group: true;
+  }
+
+  .collection-card-featured {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  .collection-visual {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .collection-card-featured .collection-visual { height: 420px; }
+  .collection-visual-sm { height: 280px; }
+  .collection-visual-md { height: 340px; }
+
+  .collection-bg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: flex-end;
+    padding: 32px;
+    position: relative;
+  }
+
+  .collection-card:hover .collection-bg { transform: scale(1.04); }
+
+  .collection-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(30,8,8,0.85) 0%, transparent 55%);
+  }
+
+  .collection-info {
+    position: relative;
+    z-index: 2;
+  }
+
+  .collection-tag {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .collection-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 8px;
+    line-height: 1.1;
+  }
+
+  .collection-card-featured .collection-name { font-size: 40px; }
+
+  .collection-count {
+    font-size: 13px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 16px;
+  }
+
+  .collection-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 500;
+    border-bottom: 1px solid rgba(212,175,55,0.4);
+    padding-bottom: 2px;
+    transition: var(--transition);
+  }
+
+  .collection-card:hover .collection-cta {
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+
+  /* Collection backgrounds */
+  .bg-bridal { background: linear-gradient(160deg, #4A0E0E 0%, #7A1F1F 40%, #C96A3D 80%); }
+  .bg-festive { background: linear-gradient(160deg, #1A0A0A 0%, #4A1515 40%, #8B3030 80%); }
+  .bg-everyday { background: linear-gradient(160deg, #2C1810 0%, #5D3A35 40%, #8B6F67 80%); }
+  .bg-statement { background: linear-gradient(160deg, #1A1200 0%, #4A3A00 40%, #A88B22 80%); }
+  .bg-arrivals { background: linear-gradient(160deg, #0D1A1A 0%, #1A3A3A 40%, #2D6A6A 80%); }
+
+  /* BEST SELLERS */
+  .bestsellers {
+    padding: 100px 0;
+    background: var(--beige);
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .product-card {
+    background: var(--warm-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid var(--border);
+    position: relative;
+  }
+
+  .product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--border-gold);
+  }
+
+  .product-image {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+  }
+
+  .product-bg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .product-card:hover .product-bg { transform: scale(1.06); }
+
+  .product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--maroon);
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: var(--radius);
+  }
+
+  .product-badge-new { background: var(--terracotta); color: white; }
+  .product-badge-sale { background: var(--maroon); color: var(--gold-light); }
+
+  .product-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    opacity: 0;
+    transform: translateX(8px);
+    transition: var(--transition);
+  }
+
+  .product-card:hover .product-actions {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .product-action-btn {
+    width: 34px;
+    height: 34px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 15px;
+    transition: var(--transition);
+    color: var(--brown);
+  }
+
+  .product-action-btn:hover {
+    background: var(--terracotta);
+    color: white;
+    border-color: var(--terracotta);
+  }
+
+  .product-info {
+    padding: 16px;
+  }
+
+  .product-category {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .product-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--brown);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .product-rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .stars {
+    display: flex;
+    gap: 2px;
+    color: var(--gold);
+    font-size: 13px;
+  }
+
+  .rating-count { font-size: 12px; color: var(--text-muted); }
+
+  .product-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .product-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--maroon);
+  }
+
+  .product-price-original {
+    font-size: 14px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+    margin-left: 6px;
+  }
+
+  .add-cart-btn {
+    background: none;
+    border: 1.5px solid var(--terracotta);
+    color: var(--terracotta);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .add-cart-btn:hover {
+    background: var(--terracotta);
+    color: white;
+  }
+
+  /* WHY CHOOSE US */
+  .why-us {
+    padding: 100px 0;
+    background: var(--cream);
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .feature-card {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 36px 28px;
+    transition: var(--transition);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--terracotta), var(--gold));
+    transform: scaleX(0);
+    transition: var(--transition);
+    transform-origin: left;
+  }
+
+  .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .feature-card:hover::before { transform: scaleX(1); }
+
+  .feature-icon {
+    width: 64px;
+    height: 64px;
+    background: var(--beige);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    transition: var(--transition);
+    color: var(--terracotta);
+  }
+
+  .feature-card:hover .feature-icon {
+    background: var(--terracotta);
+    color: white;
+  }
+
+  .feature-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--brown);
+    margin-bottom: 10px;
+  }
+
+  .feature-desc { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+  /* TESTIMONIALS */
+  .testimonials {
+    padding: 100px 0;
+    background: var(--maroon);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .testimonials::before {
+    content: '"';
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 400px;
+    color: rgba(212,175,55,0.04);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .testimonials .section-title { color: var(--cream); }
+  .testimonials .section-eyebrow span { color: var(--gold-light); }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    background: rgba(255,248,240,0.06);
+    border: 1px solid rgba(212,175,55,0.2);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    transition: var(--transition);
+  }
+
+  .testimonial-card:hover {
+    background: rgba(255,248,240,0.1);
+    border-color: rgba(212,175,55,0.4);
+    transform: translateY(-4px);
+  }
+
+  .testimonial-stars { color: var(--gold); font-size: 16px; margin-bottom: 16px; }
+
+  .testimonial-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    color: var(--beige);
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .testimonial-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--terracotta), var(--maroon-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: var(--gold-light);
+    flex-shrink: 0;
+  }
+
+  .testimonial-name {
+    font-weight: 500;
+    color: var(--cream);
+    font-size: 15px;
+  }
+
+  .testimonial-meta {
+    font-size: 12px;
+    color: rgba(245,230,211,0.55);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+  }
+
+  .verified-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    background: rgba(212,175,55,0.15);
+    color: var(--gold);
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+  }
+
+  /* INSTAGRAM */
+  .instagram {
+    padding: 100px 0;
+    background: var(--cream);
+  }
+
+  .insta-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .insta-item {
+    aspect-ratio: 1;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .insta-bg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s ease;
+  }
+
+  .insta-item:hover .insta-bg { transform: scale(1.08); }
+
+  .insta-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(62,39,35,0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    color: white;
+    font-size: 24px;
+  }
+
+  .insta-item:hover .insta-overlay { background: rgba(62,39,35,0.5); }
+  .insta-overlay svg { opacity: 0; transition: var(--transition); }
+  .insta-item:hover .insta-overlay svg { opacity: 1; }
+
+  .insta-colors {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .insta-1 { background: linear-gradient(135deg, #8B4513, #C96A3D, #E8896B); }
+  .insta-2 { background: linear-gradient(135deg, #4A0E0E, #7A1F1F, #C96A3D); }
+  .insta-3 { background: linear-gradient(135deg, #A88B22, #D4AF37, #E8CC6E); }
+  .insta-4 { background: linear-gradient(135deg, #2C1810, #5D3A35, #8B6F67); }
+  .insta-5 { background: linear-gradient(135deg, #1A3A3A, #2D6A6A, #4A9090); }
+  .insta-6 { background: linear-gradient(135deg, #3D0E0E, #7A1F1F, #D4AF37); }
+
+  .insta-follow {
+    text-align: center;
+  }
+
+  .insta-handle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--brown);
+    margin-bottom: 16px;
+  }
+
+  .insta-handle a { color: var(--terracotta); }
+
+  /* NEWSLETTER */
+  .newsletter {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--beige) 0%, var(--beige-dark) 100%);
+    position: relative;
+  }
+
+  .newsletter::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+  }
+
+  .newsletter-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+  }
+
+  .newsletter-content { flex: 1; }
+
+  .newsletter-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .newsletter-sub { font-size: 15px; color: var(--text-muted); }
+
+  .newsletter-form {
+    flex: 1;
+    display: flex;
+    gap: 0;
+  }
+
+  .newsletter-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 1.5px solid var(--border);
+    border-right: none;
+    border-radius: var(--radius) 0 0 var(--radius);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    background: white;
+    color: var(--brown);
+    outline: none;
+    transition: var(--transition);
+  }
+
+  .newsletter-input:focus { border-color: var(--terracotta); }
+  .newsletter-input::placeholder { color: var(--text-muted); }
+
+  .newsletter-btn {
+    background: var(--terracotta);
+    color: white;
+    padding: 15px 28px;
+    border: 1.5px solid var(--terracotta);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'DM Sans', sans-serif;
+    white-space: nowrap;
+  }
+
+  .newsletter-btn:hover { background: var(--terracotta-dark); border-color: var(--terracotta-dark); }
+
+  .newsletter-note {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--brown);
+    color: var(--beige);
+    padding: 80px 0 0;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 60px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(245,230,211,0.12);
+  }
+
+  .footer-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--gold-light);
+    margin-bottom: 4px;
+    letter-spacing: 0.04em;
+  }
+
+  .footer-brand-tag {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 20px;
+  }
+
+  .footer-brand-desc {
+    font-size: 14px;
+    color: rgba(245,230,211,0.6);
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 12px;
+  }
+
+  .social-link {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(245,230,211,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: rgba(245,230,211,0.6);
+    transition: var(--transition);
+  }
+
+  .social-link:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: white;
+    transform: translateY(-3px);
+  }
+
+  .footer-col-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--cream);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(212,175,55,0.2);
+  }
+
+  .footer-links { list-style: none; }
+
+  .footer-links li { margin-bottom: 10px; }
+
+  .footer-links a {
+    font-size: 13px;
+    color: rgba(245,230,211,0.6);
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-links a:hover { color: var(--gold-light); padding-left: 4px; }
+
+  .footer-contact-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .footer-contact-icon {
+    color: var(--terracotta);
+    font-size: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .footer-contact-text {
+    font-size: 13px;
+    color: rgba(245,230,211,0.6);
+    line-height: 1.6;
+  }
+
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .footer-bottom-text {
+    font-size: 12px;
+    color: rgba(245,230,211,0.4);
+  }
+
+  .footer-bottom-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-bottom-links a {
+    font-size: 12px;
+    color: rgba(245,230,211,0.4);
+    transition: var(--transition);
+  }
+
+  .footer-bottom-links a:hover { color: var(--gold-light); }
+
+  /* PAYMENT ICONS */
+  .payment-icons {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+  }
+
+  .payment-icon {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius);
+    padding: 4px 10px;
+    font-size: 11px;
+    color: rgba(245,230,211,0.5);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+  }
+
+  /* WHATSAPP */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 56px;
+    height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    z-index: 200;
+    transition: var(--transition);
+    cursor: pointer;
+  }
+
+  .whatsapp-float:hover {
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 8px 32px rgba(37,211,102,0.5);
+  }
+
+  /* DIVIDER */
+  .gold-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 auto 56px;
+    justify-content: center;
+  }
+
+  .gold-divider-line { height: 1px; width: 80px; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .gold-divider-line.right { background: linear-gradient(90deg, var(--gold), transparent); }
+  .gold-divider-diamond {
+    width: 8px; height: 8px;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
+
+  /* TRUST STRIP */
+  .trust-strip {
+    background: var(--brown);
+    padding: 20px 0;
+    border-top: 1px solid rgba(212,175,55,0.15);
+  }
+
+  .trust-strip-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(245,230,211,0.65);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+  }
+
+  .trust-icon { color: var(--gold); font-size: 18px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .products-grid { grid-template-columns: repeat(2, 1fr); }
+    .collections-grid { grid-template-columns: repeat(2, 1fr); }
+    .collection-card-featured { grid-column: span 2; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    .hero-image-area { display: none; }
+    .hero h1 { font-size: 52px; }
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+    .insta-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .nav-search { display: none; }
+    .story-grid { grid-template-columns: 1fr; gap: 40px; }
+    .collections-grid { grid-template-columns: 1fr; }
+    .collection-card-featured { grid-column: span 1; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .features-grid { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .newsletter-inner { flex-direction: column; gap: 32px; }
+    .newsletter-form { width: 100%; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .hero-stats { display: none; }
+    .insta-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero { min-height: 70vh; }
+    .brand-story, .collections, .bestsellers, .why-us, .testimonials, .instagram { padding: 64px 0; }
+  }
+
+  @media (max-width: 480px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 36px; }
+    .hero-ctas { flex-direction: column; }
+    .btn-primary, .btn-outline { justify-content: center; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes float-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-in {
+    animation: float-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .delay-1 { animation-delay: 0.1s; opacity: 0; }
+  .delay-2 { animation-delay: 0.25s; opacity: 0; }
+  .delay-3 { animation-delay: 0.4s; opacity: 0; }
+  .delay-4 { animation-delay: 0.55s; opacity: 0; }
+
+  /* PRODUCT PAGE MODAL */
+  .quickview-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(62,39,35,0.6);
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    backdrop-filter: blur(4px);
+  }
+
+  .quickview-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .quickview-modal {
+    background: var(--warm-white);
+    border-radius: var(--radius-xl);
+    max-width: 860px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    transform: scale(0.95) translateY(16px);
+    transition: transform 0.3s ease;
+  }
+
+  .quickview-overlay.active .quickview-modal {
+    transform: scale(1) translateY(0);
+  }
+
+  .quickview-image {
+    aspect-ratio: 1;
+    background: linear-gradient(160deg, #8B4513 0%, #C96A3D 50%, #E8896B 100%);
+    border-radius: var(--radius-xl) 0 0 var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .quickview-details {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .quickview-close {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 38px;
+    height: 38px;
+    background: rgba(62,39,35,0.08);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--brown);
+    transition: var(--transition);
+  }
+
+  .quickview-close:hover { background: rgba(62,39,35,0.15); }
+
+  .size-options { display: flex; gap: 8px; flex-wrap: wrap; }
+
+  .size-btn {
+    padding: 6px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 13px;
+    cursor: pointer;
+    transition: var(--transition);
+    background: white;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--brown);
+  }
+
+  .size-btn.active, .size-btn:hover {
+    border-color: var(--terracotta);
+    background: var(--terracotta);
+    color: white;
+  }
+
+  .qty-control {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    width: fit-content;
+  }
+
+  .qty-btn {
+    width: 36px;
+    height: 36px;
+    background: var(--beige);
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--brown);
+    transition: var(--transition);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .qty-btn:hover { background: var(--terracotta); color: white; }
+
+  .qty-num {
+    width: 48px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--brown);
+    background: white;
+    border: none;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .quickview-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .btn-add-cart {
+    background: var(--terracotta);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-add-cart:hover { background: var(--terracotta-dark); }
+
+  .btn-buy-now {
+    background: var(--maroon);
+    color: var(--gold-light);
+    padding: 14px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .btn-buy-now:hover { background: #5A1515; }
+
+  .product-detail-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+    margin-top: 4px;
+  }
+
+  .detail-tab {
+    padding: 8px 16px;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: var(--transition);
+    color: var(--text-muted);
+    margin-bottom: -1px;
+    background: none;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .detail-tab.active {
+    color: var(--terracotta);
+    border-bottom-color: var(--terracotta);
+  }
+
+  /* MINI CART SIDEBAR */
+  .cart-sidebar {
+    position: fixed;
+    top: 0; right: 0; bottom: 0;
+    width: 380px;
+    background: var(--warm-white);
+    z-index: 400;
+    transform: translateX(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: -8px 0 40px rgba(62,39,35,0.12);
+  }
+
+  .cart-sidebar.open { transform: translateX(0); }
+
+  .cart-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(62,39,35,0.4);
+    z-index: 390;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    backdrop-filter: blur(2px);
+  }
+
+  .cart-backdrop.show { opacity: 1; pointer-events: auto; }
+
+  .cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .cart-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--brown);
+  }
+
+  .cart-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px;
+  }
+
+  .cart-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .cart-item-img {
+    width: 80px;
+    height: 96px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .cart-item-details { flex: 1; }
+
+  .cart-item-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    color: var(--brown);
+    margin-bottom: 4px;
+  }
+
+  .cart-item-variant {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .cart-item-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--maroon);
+  }
+
+  .cart-footer {
+    padding: 24px;
+    border-top: 1px solid var(--border);
+    background: var(--beige);
+  }
+
+  .cart-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .cart-subtotal-label { font-size: 14px; color: var(--text-muted); }
+
+  .cart-subtotal-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--brown);
+  }
+
+  @media (max-width: 480px) {
+    .cart-sidebar { width: 100%; }
+    .quickview-modal { grid-template-columns: 1fr; }
+    .quickview-image { display: none; }
+  }
+
+  /* STICKY BREADCRUMB */
+  .breadcrumb {
+    padding: 12px 0;
+    font-size: 13px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .breadcrumb a { color: var(--text-muted); transition: var(--transition); }
+  .breadcrumb a:hover { color: var(--terracotta); }
+  .breadcrumb-sep { color: var(--border); }
+  .breadcrumb-current { color: var(--brown); font-weight: 500; }
+
+  /* SCROLL-REVEAL placeholder for smooth reveals */
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Decorative SVG patterns */
+  .section-ornament {
+    text-align: center;
+    margin-bottom: 32px;
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    opacity: 0.5;
+    letter-spacing: 0.3em;
+  }
+
+  /* Tabs */
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* Cart count */
+  #cartCount { display: none; }
+  #cartCount.has-items { display: flex; }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement">
+  ✦ &nbsp; Free shipping on orders above ₹999 &nbsp;|&nbsp; Use code <span>SHREEDEEP10</span> for 10% off your first order &nbsp;|&nbsp; Handcrafted with love from Bengal &nbsp; ✦
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="brand-name">Shreedeeptam</span>
+        <span class="brand-tagline">Handcrafted Terracotta Jewellery</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#bestsellers">Shop</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#newsletter">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="nav-search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search jewellery…" aria-label="Search">
+        </div>
+
+        <button class="nav-icon-btn" aria-label="Wishlist" title="Wishlist">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+
+        <button class="nav-icon-btn" aria-label="Open cart" onclick="toggleCart()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge has-items" id="cartCount">2</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+
+  <!-- Decorative SVG mandala -->
+  <svg class="hero-mandala" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="200" cy="200" r="180" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="140" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="100" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="60" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="20" stroke="#D4AF37" stroke-width="0.5"/>
+    <g stroke="#D4AF37" stroke-width="0.5">
+      <line x1="200" y1="20" x2="200" y2="380"/>
+      <line x1="20" y1="200" x2="380" y2="200"/>
+      <line x1="72" y1="72" x2="328" y2="328"/>
+      <line x1="328" y1="72" x2="72" y2="328"/>
+    </g>
+    <g stroke="#D4AF37" stroke-width="0.5" opacity="0.6">
+      <line x1="200" y1="20" x2="200" y2="380" transform="rotate(22.5 200 200)"/>
+      <line x1="200" y1="20" x2="200" y2="380" transform="rotate(45 200 200)"/>
+      <line x1="200" y1="20" x2="200" y2="380" transform="rotate(67.5 200 200)"/>
+    </g>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(0 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(45 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(90 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(135 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(180 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(225 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(270 200 200)"/>
+    <polygon points="200,60 220,180 200,200 180,180" fill="#D4AF37" opacity="0.08" transform="rotate(315 200 200)"/>
+  </svg>
+
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow animate-in">
+        <span class="hero-eyebrow-line"></span>
+        <span>Since 2018 · Bengal, India</span>
+        <span class="hero-eyebrow-line"></span>
+      </div>
+
+      <h1 class="animate-in delay-1">
+        Handcrafted Terracotta Jewellery –<br>
+        Where <em>Tradition</em> Meets Elegance
+      </h1>
+
+      <p class="hero-sub animate-in delay-2">
+        Each piece tells a story of skilled hands, ancient clay, and timeless artistry. Discover jewellery that celebrates who you are — rooted in heritage, designed for today.
+      </p>
+
+      <div class="hero-ctas animate-in delay-3">
+        <a href="#bestsellers" class="btn-primary">
+          Shop Collection
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#collections" class="btn-outline">
+          Explore New Arrivals
+        </a>
+      </div>
+
+      <div class="hero-stats animate-in delay-4">
+        <div>
+          <div class="hero-stat-num">5000+</div>
+          <div class="hero-stat-label">Happy Customers</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">200+</div>
+          <div class="hero-stat-label">Unique Designs</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Handmade</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">4.9★</div>
+          <div class="hero-stat-label">Avg. Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero visual area -->
+  <div class="hero-image-area">
+    <div class="hero-visual">
+      <svg viewBox="0 0 400 500" width="80%" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Stylised terracotta necklace illustration -->
+        <ellipse cx="200" cy="120" rx="80" ry="12" stroke="#D4AF37" stroke-width="2" fill="none"/>
+        <!-- Necklace chain -->
+        <path d="M120 120 Q80 200 100 300 Q130 380 200 400 Q270 380 300 300 Q320 200 280 120" stroke="#D4AF37" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+        <!-- Central pendant -->
+        <rect x="174" y="360" width="52" height="64" rx="8" fill="#C96A3D" opacity="0.9"/>
+        <rect x="180" y="366" width="40" height="52" rx="6" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+        <circle cx="200" cy="392" r="8" fill="#D4AF37" opacity="0.8"/>
+        <!-- Side beads -->
+        <circle cx="140" cy="280" r="10" fill="#C96A3D" opacity="0.85"/>
+        <circle cx="155" cy="310" r="8" fill="#7A1F1F" opacity="0.85"/>
+        <circle cx="260" cy="280" r="10" fill="#C96A3D" opacity="0.85"/>
+        <circle cx="245" cy="310" r="8" fill="#7A1F1F" opacity="0.85"/>
+        <!-- Accent circles -->
+        <circle cx="200" cy="120" r="6" fill="#D4AF37"/>
+        <!-- Earrings (left) -->
+        <rect x="36" y="160" width="36" height="56" rx="6" fill="#C96A3D" opacity="0.75"/>
+        <rect x="40" y="164" width="28" height="48" rx="4" fill="none" stroke="#D4AF37" stroke-width="1"/>
+        <circle cx="54" cy="188" r="5" fill="#D4AF37" opacity="0.7"/>
+        <line x1="54" y1="154" x2="54" y2="162" stroke="#D4AF37" stroke-width="2"/>
+        <!-- Earrings (right) -->
+        <rect x="328" y="160" width="36" height="56" rx="6" fill="#C96A3D" opacity="0.75"/>
+        <rect x="332" y="164" width="28" height="48" rx="4" fill="none" stroke="#D4AF37" stroke-width="1"/>
+        <circle cx="346" cy="188" r="5" fill="#D4AF37" opacity="0.7"/>
+        <line x1="346" y1="154" x2="346" y2="162" stroke="#D4AF37" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="container">
+    <div class="trust-strip-inner">
+      <div class="trust-item">
+        <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Secure Payments
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Nationwide Delivery
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        Easy Returns
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Made in Bengal, India
+      </div>
+      <div class="trust-item">
+        <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.8h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.91 10.4a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.91.35 1.85.58 2.81.71A2 2 0 0 1 21.72 18z"/></svg>
+        WhatsApp Support
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BRAND STORY -->
+<section class="brand-story" id="story">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-image-mosaic">
+        <div class="story-img story-img-main story-img-1">
+          <div class="story-img-bg">
+            <div class="story-img-placeholder">🏺</div>
+          </div>
+          <div class="artisan-badge">Master Artisan at Work</div>
+        </div>
+        <div class="story-img story-img-2">
+          <div class="story-img-bg">
+            <div class="story-img-placeholder" style="font-size:36px;">🤲</div>
+          </div>
+        </div>
+        <div class="story-img story-img-3">
+          <div class="story-img-bg">
+            <div class="story-img-placeholder" style="font-size:36px;">✨</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-content">
+        <div class="section-eyebrow" style="margin-bottom:16px;">
+          <span class="section-eyebrow-line"></span>
+          <span>Our Heritage</span>
+          <span class="section-eyebrow-line right"></span>
+        </div>
+
+        <h2 style="font-size: clamp(30px, 3vw, 44px); font-weight:400; color:var(--brown); margin-bottom:24px; line-height:1.2;">
+          Rooted in Clay,<br>Crafted <em style="font-style:italic;color:var(--terracotta);">with Purpose</em>
+        </h2>
+
+        <blockquote class="story-quote">
+          "Every piece of jewellery carries the fingerprints of the artisan who shaped it — that is where its soul lives."
+        </blockquote>
+
+        <p class="story-text">
+          Shreedeeptam was born from a deep reverence for Bengal's terracotta tradition — a craft that has flourished along the banks of the Bhagirathi for over five centuries. We bridge the gap between ancestral technique and contemporary sensibility.
+        </p>
+
+        <p class="story-text">
+          Our artisans hand-shape natural clay, fire each piece in traditional kilns, and finish them with mineral pigments and gold accents. No two pieces are identical. Each carries the subtle, beautiful imperfection of a human hand — making every purchase truly one of a kind.
+        </p>
+
+        <p class="story-text">
+          We partner directly with rural craftswomen, ensuring fair wages, creative recognition, and the preservation of a living art form that deserves to thrive.
+        </p>
+
+        <div class="artisan-row">
+          <div class="artisan-avatar">প</div>
+          <div>
+            <div class="artisan-info-name">Priya Banerjee</div>
+            <div class="artisan-info-role">Lead Artisan · 18 years experience</div>
+          </div>
+          <div style="flex:1"></div>
+          <a href="#" class="btn-primary" style="padding:10px 22px; font-size:12px;">
+            Read Our Story
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="margin:0 auto 16px;">
+        <span class="section-eyebrow-line"></span>
+        <span>Curated for You</span>
+        <span class="section-eyebrow-line right"></span>
+      </div>
+      <h2 class="section-title">Explore Our <em>Collections</em></h2>
+      <p class="section-desc">From bridal grandeur to everyday grace — discover jewellery crafted for every chapter of your story.</p>
+    </div>
+
+    <div class="collections-grid">
+      <!-- Bridal — Featured -->
+      <div class="collection-card collection-card-featured reveal">
+        <div class="collection-visual">
+          <div class="collection-bg bg-bridal" style="height:420px; position:relative;">
+            <div class="collection-overlay"></div>
+            <div class="collection-info">
+              <div class="collection-tag">✦ Signature Collection</div>
+              <div class="collection-name">Bridal<br>Collection</div>
+              <div class="collection-count">48 exquisite pieces</div>
+              <a href="#" class="collection-cta">
+                Explore Collection
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Festive -->
+      <div class="collection-card reveal">
+        <div class="collection-visual collection-visual-sm">
+          <div class="collection-bg bg-festive" style="height:280px; position:relative;">
+            <div class="collection-overlay"></div>
+            <div class="collection-info">
+              <div class="collection-tag">✦ Festive</div>
+              <div class="collection-name">Festive<br>Collection</div>
+              <div class="collection-count">32 pieces</div>
+              <a href="#" class="collection-cta">Explore →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Everyday Elegance -->
+      <div class="collection-card reveal">
+        <div class="collection-visual collection-visual-md">
+          <div class="collection-bg bg-everyday" style="height:340px; position:relative;">
+            <div class="collection-overlay"></div>
+            <div class="collection-info">
+              <div class="collection-tag">✦ Daily Wear</div>
+              <div class="collection-name">Everyday<br>Elegance</div>
+              <div class="collection-count">64 pieces</div>
+              <a href="#" class="collection-cta">Explore →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statement -->
+      <div class="collection-card reveal">
+        <div class="collection-visual collection-visual-md">
+          <div class="collection-bg bg-statement" style="height:340px; position:relative;">
+            <div class="collection-overlay"></div>
+            <div class="collection-info">
+              <div class="collection-tag">✦ Bold & Beautiful</div>
+              <div class="collection-name">Statement<br>Jewellery</div>
+              <div class="collection-count">28 pieces</div>
+              <a href="#" class="collection-cta">Explore →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- New Arrivals -->
+      <div class="collection-card reveal">
+        <div class="collection-visual collection-visual-sm">
+          <div class="collection-bg bg-arrivals" style="height:280px; position:relative;">
+            <div class="collection-overlay"></div>
+            <div class="collection-info">
+              <div class="collection-tag">✦ Just In</div>
+              <div class="collection-name">New<br>Arrivals</div>
+              <div class="collection-count">12 new pieces</div>
+              <a href="#" class="collection-cta">Shop New →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="bestsellers" id="bestsellers">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="margin:0 auto 16px;">
+        <span class="section-eyebrow-line"></span>
+        <span>Most Loved</span>
+        <span class="section-eyebrow-line right"></span>
+      </div>
+      <h2 class="section-title">Our <em>Best Sellers</em></h2>
+      <p class="section-desc">Discover the pieces our customers return to again and again — each a small masterpiece.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card reveal" onclick="openQuickview('Marigold Terracotta Choker Set', '₹1,249', 'Bridal Collection')">
+        <div class="product-image">
+          <div class="product-bg" style="background: linear-gradient(160deg, #4A0E0E 0%, #7A1F1F 50%, #C96A3D 100%);">
+            <svg viewBox="0 0 120 160" width="80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="60" cy="30" rx="30" ry="5" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+              <path d="M30 30 Q20 70 30 110 Q45 140 60 145 Q75 140 90 110 Q100 70 90 30" stroke="#D4AF37" stroke-width="1.5" fill="none" stroke-dasharray="3 2"/>
+              <rect x="44" y="110" width="32" height="40" rx="6" fill="#C96A3D" opacity="0.85"/>
+              <circle cx="60" cy="130" r="7" fill="#D4AF37" opacity="0.7"/>
+              <circle cx="38" cy="85" r="8" fill="#C96A3D" opacity="0.8"/>
+              <circle cx="82" cy="85" r="8" fill="#C96A3D" opacity="0.8"/>
+            </svg>
+          </div>
+          <span class="product-badge">Bestseller</span>
+          <div class="product-actions">
+            <button class="product-action-btn" title="Add to Wishlist" onclick="event.stopPropagation()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <button class="product-action-btn" title="Quick View" onclick="event.stopPropagation(); openQuickview('Marigold Terracotta Choker Set', '₹1,249', 'Bridal Collection')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Bridal Collection</div>
+          <div class="product-name">Marigold Terracotta Choker Set</div>
+          <div class="product-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-count">(124)</span>
+          </div>
+          <div class="product-price-row">
+            <div>
+              <span class="product-price">₹1,249</span>
+              <span class="product-price-original">₹1,650</span>
+            </div>
+            <button class="add-cart-btn" onclick="event.stopPropagation(); addToCart()">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card reveal" onclick="openQuickview('Peacock Jhumka Earrings', '₹649', 'Festive Collection')">
+        <div class="product-image">
+          <div class="product-bg" style="background: linear-gradient(160deg, #1A1200 0%, #4A3A00 50%, #A88B22 100%);">
+            <svg viewBox="0 0 120 160" width="80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Jhumka pair -->
+              <line x1="35" y1="20" x2="35" y2="40" stroke="#D4AF37" stroke-width="2"/>
+              <circle cx="35" cy="45" r="5" fill="#D4AF37"/>
+              <rect x="18" y="50" width="34" height="44" rx="17" fill="#C96A3D" opacity="0.85"/>
+              <circle cx="35" cy="72" r="12" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+              <circle cx="35" cy="72" r="5" fill="#D4AF37" opacity="0.7"/>
+              <!-- Second earring -->
+              <line x1="85" y1="20" x2="85" y2="40" stroke="#D4AF37" stroke-width="2"/>
+              <circle cx="85" cy="45" r="5" fill="#D4AF37"/>
+              <rect x="68" y="50" width="34" height="44" rx="17" fill="#7A1F1F" opacity="0.85"/>
+              <circle cx="85" cy="72" r="12" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+              <circle cx="85" cy="72" r="5" fill="#D4AF37" opacity="0.7"/>
+            </svg>
+          </div>
+          <span class="product-badge product-badge-new">New</span>
+          <div class="product-actions">
+            <button class="product-action-btn" title="Add to Wishlist" onclick="event.stopPropagation()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <button class="product-action-btn" title="Quick View" onclick="event.stopPropagation(); openQuickview('Peacock Jhumka Earrings', '₹649', 'Festive Collection')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Festive Collection</div>
+          <div class="product-name">Peacock Jhumka Earrings</div>
+          <div class="product-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-count">(89)</span>
+          </div>
+          <div class="product-price-row">
+            <div>
+              <span class="product-price">₹649</span>
+            </div>
+            <button class="add-cart-btn" onclick="event.stopPropagation(); addToCart()">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card reveal" onclick="openQuickview('Pattachitra Long Necklace', '₹1,849', 'Statement Collection')">
+        <div class="product-image">
+          <div class="product-bg" style="background: linear-gradient(160deg, #2C1810 0%, #5D3A35 50%, #8B4513 100%);">
+            <svg viewBox="0 0 120 160" width="80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="60" cy="25" rx="25" ry="4" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+              <path d="M35 25 Q15 80 25 130 Q40 155 60 158 Q80 155 95 130 Q105 80 85 25" stroke="#D4AF37" stroke-width="1" fill="none" stroke-dasharray="2 2"/>
+              <!-- Long pendant -->
+              <rect x="44" y="118" width="32" height="52" rx="4" fill="#C96A3D" opacity="0.9"/>
+              <rect x="48" y="122" width="24" height="44" rx="3" fill="none" stroke="#D4AF37" stroke-width="1"/>
+              <!-- Pattachitra motif suggestion -->
+              <circle cx="60" cy="139" r="6" fill="#D4AF37" opacity="0.65"/>
+              <rect x="55" y="148" width="10" height="12" rx="2" fill="#D4AF37" opacity="0.35"/>
+              <!-- Side clusters -->
+              <circle cx="30" cy="75" r="7" fill="#C96A3D" opacity="0.75"/>
+              <circle cx="42" cy="90" r="5" fill="#7A1F1F" opacity="0.8"/>
+              <circle cx="90" cy="75" r="7" fill="#C96A3D" opacity="0.75"/>
+              <circle cx="78" cy="90" r="5" fill="#7A1F1F" opacity="0.8"/>
+            </svg>
+          </div>
+          <span class="product-badge product-badge-sale">Sale</span>
+          <div class="product-actions">
+            <button class="product-action-btn" title="Add to Wishlist" onclick="event.stopPropagation()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <button class="product-action-btn" title="Quick View" onclick="event.stopPropagation(); openQuickview('Pattachitra Long Necklace', '₹1,849', 'Statement Collection')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Statement Collection</div>
+          <div class="product-name">Pattachitra Long Necklace</div>
+          <div class="product-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-count">(67)</span>
+          </div>
+          <div class="product-price-row">
+            <div>
+              <span class="product-price">₹1,849</span>
+              <span class="product-price-original">₹2,200</span>
+            </div>
+            <button class="add-cart-btn" onclick="event.stopPropagation(); addToCart()">Add</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card reveal" onclick="openQuickview('Floral Stud Earrings Set', '₹449', 'Everyday Elegance')">
+        <div class="product-image">
+          <div class="product-bg" style="background: linear-gradient(160deg, #0D1A1A 0%, #1A3A3A 50%, #2D6A6A 100%);">
+            <svg viewBox="0 0 120 160" width="80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Floral stud set -->
+              <circle cx="40" cy="60" r="22" fill="#C96A3D" opacity="0.75"/>
+              <circle cx="40" cy="60" r="14" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+              <circle cx="40" cy="60" r="5" fill="#D4AF37" opacity="0.8"/>
+              <!-- Petals -->
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(0 40 60)"/>
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(60 40 60)"/>
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(120 40 60)"/>
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(180 40 60)"/>
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(240 40 60)"/>
+              <ellipse cx="40" cy="42" rx="5" ry="9" fill="#D4AF37" opacity="0.35" transform="rotate(300 40 60)"/>
+              <!-- Second earring -->
+              <circle cx="80" cy="100" r="22" fill="#7A1F1F" opacity="0.75"/>
+              <circle cx="80" cy="100" r="14" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+              <circle cx="80" cy="100" r="5" fill="#D4AF37" opacity="0.8"/>
+            </svg>
+          </div>
+          <div class="product-actions">
+            <button class="product-action-btn" title="Add to Wishlist" onclick="event.stopPropagation()">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <button class="product-action-btn" title="Quick View" onclick="event.stopPropagation(); openQuickview('Floral Stud Earrings Set', '₹449', 'Everyday Elegance')">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Everyday Elegance</div>
+          <div class="product-name">Floral Stud Earrings Set</div>
+          <div class="product-rating">
+            <div class="stars">★★★★☆</div>
+            <span class="rating-count">(203)</span>
+          </div>
+          <div class="product-price-row">
+            <div>
+              <span class="product-price">₹449</span>
+            </div>
+            <button class="add-cart-btn" onclick="event.stopPropagation(); addToCart()">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="#" class="btn-primary" style="background:var(--brown); border-color:var(--brown);">
+        View All Products
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="margin:0 auto 16px;">
+        <span class="section-eyebrow-line"></span>
+        <span>Our Promise</span>
+        <span class="section-eyebrow-line right"></span>
+      </div>
+      <h2 class="section-title">The <em>Shreedeeptam</em> Difference</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        </div>
+        <div class="feature-title">100% Handmade</div>
+        <p class="feature-desc">Every single piece is crafted entirely by hand — shaped, fired, painted, and finished by our master artisans without machinery.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="feature-title">Eco-Friendly Materials</div>
+        <p class="feature-desc">Natural clay, mineral-based pigments, and chemical-free finishes. Sustainable from earth to jewellery box.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <div class="feature-title">Lightweight & Comfortable</div>
+        <p class="feature-desc">Terracotta is naturally lightweight — you can wear statement pieces all day without discomfort. Perfect for long ceremonies and festive occasions.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="feature-title">Unique Artisan Designs</div>
+        <p class="feature-desc">Each design is original, inspired by Bengal's rich artistic traditions — Pattachitra, Dokra motifs, and temple art — reimagined for the modern woman.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
+        <div class="feature-title">Secure Payments</div>
+        <p class="feature-desc">UPI, net banking, all major cards, and pay-on-delivery options. Every transaction is SSL-encrypted for your safety.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <div class="feature-title">Nationwide Delivery</div>
+        <p class="feature-desc">Thoughtfully packed in our signature terracotta-toned gift boxes, delivered safely to your door across India in 3–7 business days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="margin:0 auto 16px;">
+        <span class="section-eyebrow-line"></span>
+        <span style="color:rgba(245,230,211,0.7);">Customer Stories</span>
+        <span class="section-eyebrow-line right"></span>
+      </div>
+      <h2 class="section-title">Loved by <em style="color:var(--gold-light);">5000+</em> Women</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"I ordered the Marigold Choker Set for my niece's wedding and it was absolutely stunning. The craftsmanship is beyond what I expected at this price. Every guest asked where she got it from!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Ananya Sharma</div>
+            <div class="testimonial-meta">
+              Mumbai
+              <span class="verified-badge">✓ Verified Purchase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"I am obsessed with Shreedeeptam. I've bought 6 pieces so far and each one is even more beautiful than the last. The packaging itself felt like receiving a gift. Will never stop buying!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background: linear-gradient(135deg, #A88B22, #4A3A00);">R</div>
+          <div>
+            <div class="testimonial-name">Ritika Bansal</div>
+            <div class="testimonial-meta">
+              Delhi
+              <span class="verified-badge">✓ Verified Purchase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Finally, jewellery that tells a story. As someone who values sustainability and artisanship, Shreedeeptam is exactly what I've been searching for. The quality is exceptional."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background: linear-gradient(135deg, #1A3A3A, #0D1A1A);">P</div>
+          <div>
+            <div class="testimonial-name">Preethi Nair</div>
+            <div class="testimonial-meta">
+              Bengaluru
+              <span class="verified-badge">✓ Verified Purchase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="#" style="color:var(--gold-light); font-size:13px; letter-spacing:0.12em; text-transform:uppercase; font-weight:500; border-bottom: 1px solid rgba(212,175,55,0.4); padding-bottom:3px;">
+        Read All Reviews
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM GALLERY -->
+<section class="instagram">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow" style="margin:0 auto 16px;">
+        <span class="section-eyebrow-line"></span>
+        <span>As Seen On Instagram</span>
+        <span class="section-eyebrow-line right"></span>
+      </div>
+      <h2 class="section-title">Our <em>Community</em> in Real Life</h2>
+      <p class="section-desc">Tag us in your photos @shreedeeptam for a chance to be featured.</p>
+    </div>
+
+    <div class="insta-grid reveal">
+      <div class="insta-item">
+        <div class="insta-bg insta-1"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+      <div class="insta-item">
+        <div class="insta-bg insta-2"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+      <div class="insta-item">
+        <div class="insta-bg insta-3"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+      <div class="insta-item">
+        <div class="insta-bg insta-4"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+      <div class="insta-item">
+        <div class="insta-bg insta-5"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+      <div class="insta-item">
+        <div class="insta-bg insta-6"></div>
+        <div class="insta-overlay">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="insta-follow reveal">
+      <p class="insta-handle">Follow us on Instagram <a href="#">@shreedeeptam</a></p>
+      <a href="https://instagram.com" target="_blank" class="btn-primary" style="margin:0 auto; display:inline-flex;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Follow @shreedeeptam
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-content">
+        <div class="section-eyebrow" style="margin-bottom:12px;">
+          <span class="section-eyebrow-line"></span>
+          <span>Stay Connected</span>
+        </div>
+        <h2 class="newsletter-title">
+          Join Our<br>Jewellery Community
+        </h2>
+        <p class="newsletter-sub">Get 10% off your first order, early access to new collections, and artisan stories — delivered to your inbox.</p>
+      </div>
+
+      <div style="flex:1;">
+        <div class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Your email address" aria-label="Email address">
+          <button class="newsletter-btn">Subscribe & Save 10%</button>
+        </div>
+        <p class="newsletter-note">🔒 No spam, ever. Unsubscribe anytime. We respect your privacy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div>
+        <div class="footer-brand-name">Shreedeeptam</div>
+        <div class="footer-brand-tag">Handcrafted Terracotta Jewellery</div>
+        <p class="footer-brand-desc">
+          Celebrating Bengal's rich terracotta heritage through premium handcrafted jewellery. Each piece is a labour of love, shaped by skilled artisans who carry forward a centuries-old tradition.
+        </p>
+        <div class="social-links">
+          <!-- Instagram -->
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <!-- Facebook -->
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <!-- Pinterest -->
+          <a href="#" class="social-link" aria-label="Pinterest">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="https://wa.me/91XXXXXXXXXX" class="social-link" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+
+        <div class="payment-icons" style="margin-top:20px;">
+          <div class="payment-icon">UPI</div>
+          <div class="payment-icon">Visa</div>
+          <div class="payment-icon">Mastercard</div>
+          <div class="payment-icon">RuPay</div>
+          <div class="payment-icon">COD</div>
+        </div>
+      </div>
+
+      <!-- Shop -->
+      <div>
+        <div class="footer-col-title">Shop</div>
+        <ul class="footer-links">
+          <li><a href="#">→ Bridal Collection</a></li>
+          <li><a href="#">→ Festive Collection</a></li>
+          <li><a href="#">→ Everyday Elegance</a></li>
+          <li><a href="#">→ Statement Jewellery</a></li>
+          <li><a href="#">→ New Arrivals</a></li>
+          <li><a href="#">→ Best Sellers</a></li>
+          <li><a href="#">→ Gift Sets</a></li>
+        </ul>
+      </div>
+
+      <!-- Help -->
+      <div>
+        <div class="footer-col-title">Help</div>
+        <ul class="footer-links">
+          <li><a href="#">→ FAQ</a></li>
+          <li><a href="#">→ Shipping Policy</a></li>
+          <li><a href="#">→ Return Policy</a></li>
+          <li><a href="#">→ Track Your Order</a></li>
+          <li><a href="#">→ Size Guide</a></li>
+          <li><a href="#">→ Care Instructions</a></li>
+          <li><a href="#">→ Privacy Policy</a></li>
+          <li><a href="#">→ Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-col-title">Get in Touch</div>
+
+        <div class="footer-contact-item">
+          <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="footer-contact-text">Bengal, India<br>Kolkata – 700 XXX</div>
+        </div>
+
+        <div class="footer-contact-item">
+          <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.8h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.71 2.81a2 2 0 0 1-.45 2.11L7.91 10.4a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.91.35 1.85.58 2.81.71A2 2 0 0 1 21.72 18z"/></svg>
+          <div class="footer-contact-text">+91 9XXXXXXXXX<br>Mon–Sat, 10am–7pm</div>
+        </div>
+
+        <div class="footer-contact-item">
+          <svg class="footer-contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <div class="footer-contact-text">hello@shreedeeptam.in</div>
+        </div>
+
+        <div style="margin-top:20px;">
+          <a href="https://wa.me/91XXXXXXXXXX" style="display:inline-flex; align-items:center; gap:10px; background:#25D366; color:white; padding:10px 20px; border-radius:var(--radius); font-size:13px; font-weight:500; transition:var(--transition);" onmouseover="this.style.background='#1da851'" onmouseout="this.style.background='#25D366'">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-text">
+        © 2025 Shreedeeptam. All rights reserved. Crafted with ❤️ in Bengal, India.
+      </div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- QUICK VIEW MODAL -->
+<div class="quickview-overlay" id="quickviewOverlay" onclick="closeQuickview(event)" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+  <div class="quickview-modal" style="position:relative;">
+    <div class="quickview-image">
+      <svg viewBox="0 0 200 200" width="140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <ellipse cx="100" cy="40" rx="40" ry="7" stroke="#D4AF37" stroke-width="2" fill="none"/>
+        <path d="M60 40 Q30 90 40 150 Q60 190 100 195 Q140 190 160 150 Q170 90 140 40" stroke="#D4AF37" stroke-width="1.5" fill="none" stroke-dasharray="3 2"/>
+        <rect x="76" y="150" width="48" height="58" rx="8" fill="#C96A3D" opacity="0.9"/>
+        <circle cx="100" cy="178" r="10" fill="#D4AF37" opacity="0.7"/>
+        <circle cx="55" cy="105" r="12" fill="#C96A3D" opacity="0.8"/>
+        <circle cx="145" cy="105" r="12" fill="#C96A3D" opacity="0.8"/>
+      </svg>
+    </div>
+
+    <div class="quickview-details">
+      <button class="quickview-close" onclick="closeQuickview()" aria-label="Close">✕</button>
+
+      <div style="font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--terracotta); font-weight:500;" id="qvCategory">Bridal Collection</div>
+      <h2 id="qvTitle" style="font-size:28px; font-weight:400; color:var(--brown); line-height:1.2; margin: 4px 0 8px;">Marigold Terracotta Choker Set</h2>
+
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:16px;">
+        <div style="color:var(--gold); font-size:16px;">★★★★★</div>
+        <span style="font-size:13px; color:var(--text-muted);">4.9 (124 reviews)</span>
+        <span style="font-size:13px; color:var(--terracotta);">· In Stock</span>
+      </div>
+
+      <div style="font-family:'Cormorant Garamond',serif; font-size:30px; font-weight:600; color:var(--maroon); margin-bottom:4px;" id="qvPrice">₹1,249</div>
+      <div style="font-size:12px; color:var(--text-muted); margin-bottom:16px;">MRP ₹1,650 · You save ₹401 (24%)</div>
+
+      <div class="product-detail-tabs">
+        <button class="detail-tab active" onclick="switchTab(this, 'description')">Description</button>
+        <button class="detail-tab" onclick="switchTab(this, 'materials')">Materials</button>
+        <button class="detail-tab" onclick="switchTab(this, 'care')">Care</button>
+      </div>
+
+      <div id="tab-description" class="tab-content active" style="font-size:14px; color:var(--text-muted); line-height:1.75; padding-top:12px;">
+        A stunning hand-painted terracotta choker set inspired by marigold blossoms — the sacred flower of Bengal. Includes matching earrings. Perfect for bridal ceremonies, pujas, and festive occasions. Finished with 22k gold accents.
+      </div>
+      <div id="tab-materials" class="tab-content" style="font-size:14px; color:var(--text-muted); line-height:1.75; padding-top:12px;">
+        Natural Bengal clay · Mineral-based paints · 22k gold-toned accents · Chemical-free finish. Dimensions: Choker 38cm (adjustable), Pendant 5×4cm. Weight: ~45g.
+      </div>
+      <div id="tab-care" class="tab-content" style="font-size:14px; color:var(--text-muted); line-height:1.75; padding-top:12px;">
+        Keep away from moisture and perfume. Store in the included pouch. Wipe gently with a dry cloth. Avoid dropping. With care, your terracotta jewellery will last for years.
+      </div>
+
+      <div>
+        <div style="font-size:12px; letter-spacing:0.12em; text-transform:uppercase; font-weight:500; color:var(--brown); margin-bottom:8px;">Quantity</div>
+        <div class="qty-control">
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <input class="qty-num" type="text" value="1" id="qtyNum" readonly>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+
+      <div class="quickview-actions">
+        <button class="btn-add-cart" onclick="addToCart()">
+          Add to Cart
+        </button>
+        <button class="btn-buy-now">
+          Buy Now · Secure Checkout →
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CART BACKDROP -->
+<div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart()"></div>
+
+<!-- MINI CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <div class="cart-title">Your Bag (2)</div>
+    <button onclick="toggleCart()" style="background:none;border:none;cursor:pointer;font-size:20px;color:var(--brown);" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body">
+    <!-- Cart Item 1 -->
+    <div class="cart-item">
+      <div class="cart-item-img">
+        <div style="width:100%;height:100%;background:linear-gradient(160deg,#4A0E0E,#C96A3D);"></div>
+      </div>
+      <div class="cart-item-details">
+        <div class="cart-item-name">Marigold Choker Set</div>
+        <div class="cart-item-variant">Bridal Collection · Qty: 1</div>
+        <div class="cart-item-price">₹1,249</div>
+      </div>
+    </div>
+
+    <!-- Cart Item 2 -->
+    <div class="cart-item">
+      <div class="cart-item-img">
+        <div style="width:100%;height:100%;background:linear-gradient(160deg,#1A1200,#A88B22);"></div>
+      </div>
+      <div class="cart-item-details">
+        <div class="cart-item-name">Peacock Jhumka Earrings</div>
+        <div class="cart-item-variant">Festive Collection · Qty: 1</div>
+        <div class="cart-item-price">₹649</div>
+      </div>
+    </div>
+
+    <div style="margin-top:20px; padding:14px; background:rgba(201,106,61,0.08); border-radius:var(--radius); border:1px dashed rgba(201,106,61,0.3);">
+      <div style="font-size:13px; color:var(--terracotta); font-weight:500;">🎉 You're just ₹102 away from free shipping!</div>
+    </div>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <div class="cart-subtotal-label">Subtotal (2 items)</div>
+      <div class="cart-subtotal-value">₹1,898</div>
+    </div>
+    <button class="btn-add-cart" style="width:100%; padding:14px; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:10px;" onclick="toggleCart()">
+      View Cart
+    </button>
+    <button class="btn-buy-now" style="width:100%; padding:14px; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; border:none; border-radius:var(--radius); cursor:pointer; font-family:'DM Sans',sans-serif; background:var(--maroon); color:var(--gold-light);">
+      Checkout Securely →
+    </button>
+    <div style="text-align:center; margin-top:12px; font-size:12px; color:var(--text-muted);">
+      🔒 SSL Secured · Free returns within 7 days
+    </div>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/91XXXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp" title="Chat with us on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+  // Quick View
+  function openQuickview(name, price, category) {
+    document.getElementById('qvTitle').textContent = name;
+    document.getElementById('qvPrice').textContent = price;
+    document.getElementById('qvCategory').textContent = category;
+    document.getElementById('quickviewOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeQuickview(event) {
+    if (!event || event.target === document.getElementById('quickviewOverlay')) {
+      document.getElementById('quickviewOverlay').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      document.getElementById('quickviewOverlay').classList.remove('active');
+      document.getElementById('cartSidebar').classList.remove('open');
+      document.getElementById('cartBackdrop').classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  });
+
+  // Quantity control
+  function changeQty(delta) {
+    const el = document.getElementById('qtyNum');
+    const val = Math.max(1, Math.min(10, parseInt(el.value) + delta));
+    el.value = val;
+  }
+
+  // Cart sidebar
+  function toggleCart() {
+    const sidebar = document.getElementById('cartSidebar');
+    const backdrop = document.getElementById('cartBackdrop');
+    const isOpen = sidebar.classList.contains('open');
+    sidebar.classList.toggle('open', !isOpen);
+    backdrop.classList.toggle('show', !isOpen);
+    document.body.style.overflow = isOpen ? '' : 'hidden';
+  }
+
+  // Cart add notification
+  function addToCart() {
+    const btn = event.target;
+    const original = btn.textContent;
+    btn.textContent = '✓ Added!';
+    btn.style.background = 'var(--maroon)';
+    btn.style.color = 'var(--gold-light)';
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.style.background = '';
+      btn.style.color = '';
+    }, 1800);
+  }
+
+  // Tab switching
+  function switchTab(btn, tabId) {
+    document.querySelectorAll('.detail-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('tab-' + tabId).classList.add('active');
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Newsletter form feedback
+  document.querySelector('.newsletter-btn').addEventListener('click', function() {
+    const input = document.querySelector('.newsletter-input');
+    if (input.value && input.value.includes('@')) {
+      this.textContent = '✓ Welcome to the community!';
+      this.style.background = 'var(--maroon)';
+      input.value = '';
+      setTimeout(() => {
+        this.textContent = 'Subscribe & Save 10%';
+        this.style.background = '';
+      }, 3000);
+    } else {
+      input.style.borderColor = 'var(--terracotta)';
+      input.focus();
+      setTimeout(() => { input.style.borderColor = ''; }, 2000);
+    }
+  });
+</script>
+
+</body>
+</html>
